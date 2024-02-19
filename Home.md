@@ -1,1 +1,1 @@
-Welcome to the typora_theme_ebony wiki!
+Welcome to the typora_theme_blackout wiki!
