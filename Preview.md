@@ -22,3 +22,9 @@
 ![屏幕截图 2024-02-18 185436](https://github.com/obscurefreeman/typora_theme_blackout/assets/119153032/15bcf641-9539-4e04-8425-22115d34e3ef)
 ![屏幕截图 2024-02-18 185441](https://github.com/obscurefreeman/typora_theme_blackout/assets/119153032/bd711c6c-ccbd-4906-9fa3-e1fa045734de)
 
+# Chernobyl Promotional Image
+
+![2023-10 54](https://github.com/obscurefreeman/typora_theme_blackout/assets/119153032/83ac9a81-1794-4df7-8397-d8a082943cc9)
+![2023-10 53](https://github.com/obscurefreeman/typora_theme_blackout/assets/119153032/8e965655-df2e-481d-a5b9-86456eb25a7f)
+
+
