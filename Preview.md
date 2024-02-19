@@ -1,10 +1,10 @@
-# Ebony
+# Blackout
 
 ![屏幕截图 2024-02-18 185257](https://github.com/obscurefreeman/typora_theme_ebony/assets/119153032/45ceeb7e-0e33-4766-be15-b40c7e4831ff)
 ![屏幕截图 2024-02-18 185349](https://github.com/obscurefreeman/typora_theme_ebony/assets/119153032/1965cfd5-2d4b-4422-86d1-11c225c399ee)
 ![屏幕截图 2024-02-18 185308](https://github.com/obscurefreeman/typora_theme_ebony/assets/119153032/bfcdf6ca-a306-41b5-9707-87eb155731cf)
 
-# Ebony Gamer
+# Blackout Gamer
 
 ![屏幕截图 2024-02-18 185246](https://github.com/obscurefreeman/typora_theme_ebony/assets/119153032/14ac834b-73ae-4f17-8868-c175344beb5e)
 ![屏幕截图 2024-02-18 185213](https://github.com/obscurefreeman/typora_theme_ebony/assets/119153032/4e33cc82-2789-4df3-a388-e7d1599955ff)
